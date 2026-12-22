@@ -6,12 +6,9 @@ Edward Zedd · 择德 的公开空间。
 
 ## 招牌技能
 
-- [一人公司 · AI Office](https://github.com/88zed/ai-office)：一个人 + 一个 AI 智能体 = 一支六人团队做方案，老板只拍板两次。
-
-## 这里放什么
-
-- 公开作品与方法
-- 学习笔记与框架
-- 可分享的工具与模板
+- [一人公司 · AI Office](https://github.com/88zed/ai-office)：一个老板 + 一个 AI 总管 + 六个 AI 员工 = 一支做方案的团队，老板只拍板两次。
+- [改对了没 · Correction Verification](https://github.com/88zed/correction-verification)：AI 说改好了，让它证明。纠正变清单，交付逐项验。
+- [积压清道夫 · Backlog Cleanup](https://github.com/88zed/backlog-cleanup)：对话、技能、待拍板积压整理，先治流程再清队列。
+- [市场经理修炼法 · Marketing Learning](https://github.com/88zed/marketing-learning)：品牌→内容/活动→数据→AI，五站二十课系统学习。
 
 私人备份在密藏，不对外公开。
